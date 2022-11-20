@@ -12,6 +12,7 @@ For Updating a Player as Admin:
 
 For Creating a Team as a User:
 
+
 [sequence-diagram-createTeam.pdf](https://github.com/SU-CS308-22FA/TFF-NationalTeamSelector-Team07/files/10050417/sequence-diagram-createTeam.drawio.pdf)
 -Esra
 
