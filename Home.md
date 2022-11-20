@@ -2,8 +2,9 @@ Welcome to the TFF-NationalTeamSelector-Team07 wiki!
 
 For Creating Player as Admin:
 
-![seq-dia-1](https://user-images.githubusercontent.com/94243264/202919170-e5344506-05c0-4034-8d12-b211ff3a11e5.png)
+[seq-dia-1.pdf](https://github.com/SU-CS308-22FA/TFF-NationalTeamSelector-Team07/files/10050401/seq-dia-1.pdf)
+
 
 For Updating a Player as Admin:
 
-![seq-dia-2](https://user-images.githubusercontent.com/94243264/202919190-9687181a-efbe-498b-93f7-a97fe6eeb22c.png)
+[seq-dia-2.pdf](https://github.com/SU-CS308-22FA/TFF-NationalTeamSelector-Team07/files/10050402/seq-dia-2.pdf)
