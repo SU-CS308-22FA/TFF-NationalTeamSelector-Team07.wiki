@@ -44,5 +44,6 @@ For showing the top 5 players on the home page without login:
 
 Use Case Diagram
 
-[uml.pdf](https://github.com/SU-CS308-22FA/TFF-NationalTeamSelector-Team07/files/10059161/uml.pdf)
+[useCaseDiagram.pdf](https://github.com/SU-CS308-22FA/TFF-NationalTeamSelector-Team07/files/10059171/useCaseDiagram.pdf)
+
 
