@@ -23,11 +23,15 @@ For Deleting a Team as a User:
 
 
 For Deleting a Player as an Admin:
+
 [seq-diag-sarp-2.drawio.pdf](https://github.com/SU-CS308-22FA/TFF-NationalTeamSelector-Team07/files/10058430/seq-diag-sarp-2.drawio.pdf)
+
 -Sarp
 
 For adding player to DB via CSV as an Admin:
+
 [seq-diag-sarp-1.drawio.pdf](https://github.com/SU-CS308-22FA/TFF-NationalTeamSelector-Team07/files/10058447/seq-diag-sarp-1.drawio.pdf)
+
 -Sarp
 
 
