@@ -3,12 +3,12 @@ Welcome to the TFF-NationalTeamSelector-Team07 wiki!
 For Creating Player as an Admin:
 
 [seq-dia-1.pdf](https://github.com/SU-CS308-22FA/TFF-NationalTeamSelector-Team07/files/10050401/seq-dia-1.pdf)
--bengisu
+-Bengisu
 
 For Updating a Player as an Admin:
 
 [seq-dia-2.pdf](https://github.com/SU-CS308-22FA/TFF-NationalTeamSelector-Team07/files/10050402/seq-dia-2.pdf)
--bengisu
+-Bengisu
 
 For Creating a Team as a User:
 
@@ -37,10 +37,12 @@ For dynamic header functionality based on user type:
 [header-functionality-sequence-diagram.pdf](https://github.com/SU-CS308-22FA/TFF-NationalTeamSelector-Team07/files/10059044/header-functionality-sequence-diagram.pdf)
 -Ata
 
-For showing top 5 players on the home page without login:
+For showing the top 5 players on the home page without login:
 
 [top-5-players-table-sequence-diagram.pdf](https://github.com/SU-CS308-22FA/TFF-NationalTeamSelector-Team07/files/10059056/top-5-players-table-sequence-diagram.pdf)
 -Ata
 
+Use Case Diagram
 
+[uml.pdf](https://github.com/SU-CS308-22FA/TFF-NationalTeamSelector-Team07/files/10059161/uml.pdf)
 
