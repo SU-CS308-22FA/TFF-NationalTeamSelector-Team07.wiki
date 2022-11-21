@@ -33,10 +33,14 @@ For adding player to DB via CSV as an Admin:
 -Sarp
 
 For dynamic header functionality based on user type:
+
 [header-functionality-sequence-diagram.pdf](https://github.com/SU-CS308-22FA/TFF-NationalTeamSelector-Team07/files/10059044/header-functionality-sequence-diagram.pdf)
+-Ata
 
 For showing top 5 players on the home page without login:
+
 [top-5-players-table-sequence-diagram.pdf](https://github.com/SU-CS308-22FA/TFF-NationalTeamSelector-Team07/files/10059056/top-5-players-table-sequence-diagram.pdf)
+-Ata
 
 
 
