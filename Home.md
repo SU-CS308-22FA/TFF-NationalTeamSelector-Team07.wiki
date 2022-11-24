@@ -7,7 +7,8 @@ For Creating Player as an Admin:
 
 For Updating a Player as an Admin:
 
-[seq-dia-2.pdf](https://github.com/SU-CS308-22FA/TFF-NationalTeamSelector-Team07/files/10050402/seq-dia-2.pdf)
+[seq-diag-1-Sayfa -2.drawio.pdf](https://github.com/SU-CS308-22FA/TFF-NationalTeamSelector-Team07/files/10083216/seq-diag-1-Sayfa.-2.drawio.pdf)
+
 -Bengisu
 
 For Creating a Team as a User:
